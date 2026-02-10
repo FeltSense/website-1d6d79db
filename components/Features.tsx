@@ -41,7 +41,7 @@ export default function Features() {
     {
       icon: Shield,
       title: 'Emergency Care Available',
-      description: 'When dental emergencies happen, we're here to help with prompt, professional care to relieve pain and restore your smile.'
+      description: 'When dental emergencies happen, we\'re here to help with prompt, professional care to relieve pain and restore your smile.'
     },
     {
       icon: CreditCard,
